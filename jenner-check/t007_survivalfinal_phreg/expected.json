@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T15:26:31.340151Z",
+  "_captured_run_id": "r_49f497f8664a41eb9f32b8b51d764949",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote heart (20 rows, 9 columns).",
+    "NOTE: PROC PRINT data=heart",
+    "NOTE: PROC CORR data=heart",
+    "NOTE: PROC LIFETEST data=heart",
+    "NOTE: PROC PHREG data=heart"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

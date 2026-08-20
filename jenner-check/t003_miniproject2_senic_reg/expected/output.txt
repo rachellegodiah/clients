@@ -1,0 +1,81 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: LOS                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.68641      0.68641      0.59    0.4635
+Error                   8         9.26380      1.15798                    
+Corrected Total         9         9.95021                                 
+
+Root MSE           1.07609    R-Square            0.0690
+Dependent Mean       8.87300    Adj R-Sq           -0.0474
+Coeff Var         12.12772
+
+                                              Parameter Estimates                                              
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+---------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept         1   8.09289         1.06887      7.57    <.0001                5.62807               10.55770
+infection         1   0.18798         0.24416      0.77    0.4635               -0.37505                0.75101
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: LOS                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2         3.76158      1.88079      2.13    0.1897
+Error                   7         6.18863      0.88409                    
+Corrected Total         9         9.95021                                 
+
+Root MSE           0.94026    R-Square            0.3780
+Dependent Mean       8.87300    Adj R-Sq            0.2003
+Coeff Var         10.59687
+
+                                              Parameter Estimates                                               
+
+Variable          DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+----------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept          1  12.39067         2.32749      5.32    0.0011                6.88702               17.89431
+facilities         1  -0.05996         0.02936     -2.04    0.0804               -0.12938                0.00946
+XRAY               1  -0.03774         0.03835     -0.98    0.3578               -0.12841                0.05293
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: LOS                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4         7.39805      1.84951      3.62    0.0953
+Error                   5         2.55216      0.51043                    
+Corrected Total         9         9.95021                                 
+
+Root MSE           0.71445    R-Square            0.7435
+Dependent Mean       8.87300    Adj R-Sq            0.5383
+Coeff Var          8.05190
+
+                                              Parameter Estimates                                               
+
+Variable          DF  Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+----------  --------  --------  --------------  --------  --------  ---------------------  ---------------------
+Intercept          1  10.04732         2.24680      4.47    0.0066                4.27173               15.82292
+infection          1   0.26918         0.20613      1.31    0.2484               -0.26068                0.79904
+facilities         1  -0.06731         0.02327     -2.89    0.0341               -0.12711               -0.00750
+XRAY               1  -0.04066         0.03662     -1.11    0.3174               -0.13481                0.05348
+school             1   0.08644         0.04645      1.86    0.1218               -0.03296                0.20585
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: los                                                 
+
+                      Parameter Estimates                       
+
+Variable        DF  Estimate  Standard Error   t Value  Pr > |t|
+--------  --------  --------  --------------  --------  --------
+
+       Summary of Stepwise Selection        
+
+    Step  Variable Entered/Removed  Variable
+--------  ------------------------  --------
+

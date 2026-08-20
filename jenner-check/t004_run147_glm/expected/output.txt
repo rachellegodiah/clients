@@ -1,0 +1,86 @@
+           The GLM Procedure           
+        Class Level Information        
+
+Class           Levels  Values         
+------------  --------  ---------------
+group_detail         2  Control Treated
+
+Number of Observations Read         7
+Number of Observations Used         7
+
+                            The GLM Procedure                             
+                  Dependent Variable: measure_mag_value                   
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      1812.57190   1812.57190    217.35    <.0001
+Error                   5        41.69667      8.33933                    
+Corrected Total         6      1854.26857                                 
+
+R-Square  Coeff Var  Root MSE  measure_mag_value Mean
+--------  ---------  --------  ----------------------
+0.977513    2.81226  2.887790              102.685714
+
+Source              DF   Type I SS  Mean Square   F Value    Pr > F
+------------  --------  ----------  -----------  --------  --------
+group_detail         1  1812.57190   1812.57190    217.35    <.0001
+
+Source              DF  Type III SS  Mean Square   F Value    Pr > F
+------------  --------  -----------  -----------  --------  --------
+group_detail         1   1812.57190   1812.57190    217.35    <.0001
+
+            The GLM Procedure            
+         Class Level Information         
+
+Class             Levels  Values         
+--------------  --------  ---------------
+group_detail           2  Control Treated
+expt_timepoint         1                 
+
+Number of Observations Read         7
+Number of Observations Used         7
+
+                            The GLM Procedure                             
+                  Dependent Variable: measure_mag_value                   
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      1812.57190   1812.57190    217.35    <.0001
+Error                   5        41.69667      8.33933                    
+Corrected Total         6      1854.26857                                 
+
+R-Square  Coeff Var  Root MSE  measure_mag_value Mean
+--------  ---------  --------  ----------------------
+0.977513    2.81226  2.887790              102.685714
+
+Source                DF   Type I SS  Mean Square   F Value    Pr > F
+--------------  --------  ----------  -----------  --------  --------
+group_detail           1  1812.57190   1812.57190    217.35    <.0001
+expt_timepoint         0     0.00000            .                    
+
+Source                DF  Type III SS  Mean Square   F Value    Pr > F
+--------------  --------  -----------  -----------  --------  --------
+group_detail           1   1812.57190   1812.57190    217.35    <.0001
+expt_timepoint         0      0.00000            .                    
+
+                        Parameter Estimates                        
+
+Parameter              Estimate  Standard Error   t Value  Pr > |t|
+--------------------  ---------  --------------  --------  --------
+Intercept             121.26667         1.66727     72.73    <.0001
+group_detail Treated  -32.51667         2.20559    -14.74    <.0001
+
+              Least Squares Means for group_detail              
+
+group_detail  measure_mag_value LSMEAN  Standard Error  Pr > |t|
+------------  ------------------------  --------------  --------
+Control                       121.2667          1.6673    <.0001
+Treated                        88.7500          1.4439    <.0001
+
+              Least Squares Means for group_detail              
+
+group_detail  measure_mag_value LSMEAN  Standard Error  Pr > |t|
+------------  ------------------------  --------------  --------
+Control                       121.2667          1.6673    <.0001
+Treated                        88.7500          1.4439    <.0001
+
