@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T15:26:31.337932Z",
+  "_captured_run_id": "r_6b06eadb97934868aafa88727ba848db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote addicts (238 rows, 6 columns).",
+    "NOTE: PROC SORT data=addicts",
+    "NOTE: Wrote addicts (100 rows, 6 columns).",
+    "NOTE: PROC LIFETEST data=_lifetest_by_temp",
+    "NOTE: PROC GLM data=addicts"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

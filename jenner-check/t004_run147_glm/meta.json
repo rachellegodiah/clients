@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_run147_glm",
+  "source_file": "Run147.sas",
+  "source_blob_sha": "b8cd0a5502eddcdaad7afaa7196be6d3a40bddc4",
+  "source_commit": "cb643b1cd19b140f461ab8befd8c7c551d87cb67",
+  "notes": "PROC GLM (two calls) on a mock inhibition-assay dataset (group_detail, expt_timepoint, measure_label, measure_mag_value) substituted for the local CSV the original reads via PROC IMPORT. Preserves the original's inh3->inh4 filter (measure_label='Donut_Area' and expt_timepoint='48H'), which is why the second GLM's expt_timepoint CLASS variable collapses to a single level -- that's the original script's own filter logic, faithfully reproduced."
+}

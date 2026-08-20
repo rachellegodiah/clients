@@ -1,0 +1,44 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA automobile
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote automobile (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=automobile
+
+NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support).
+NOTE: PROC GENMOD using Python wrapper
+NOTE: 
+NOTE: Response Variable: COUNT
+NOTE: Distribution: POISSON
+NOTE: Link Function: LOG
+NOTE: Number of Observations: 8
+NOTE:   Model fitted successfully with 8 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: PROC LOGISTIC data=automobile
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC GENMOD data=automobile
+
+NOTE: PROC GENMOD using Python wrapper (interaction/GEE/Tweedie support).
+NOTE: PROC GENMOD using Python wrapper
+NOTE: 
+NOTE: Response Variable: COUNT
+NOTE: Distribution: POISSON
+NOTE: Link Function: LOG
+NOTE: Number of Observations: 8
+NOTE:   Model fitted successfully with 8 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.

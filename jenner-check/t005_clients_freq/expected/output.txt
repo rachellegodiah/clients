@@ -1,0 +1,144 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+discharge    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+no                  10    100.00           10       100.00
+
+discharge=no
+
+client  PCP  med  eye  A1C  hyperlipidemia  onstatin  diabetes  
+C001    Y    Y    N    N    Yes             no        Yes
+C002              Y    Y    No              no        No
+C003    Y    N    N         Yes             no        Yes
+C004    Y    Y    Y    Y    No              no        No
+C005         Y    Y    Y    Yes             yes       Yes
+C006    Y    Y         N    Yes             no        Yes
+C007    Y    Y    Y    Y    No              no        No
+C008              N    N    Yes             no        Yes
+C009    Y    Y    Y    Y    Yes             yes       Yes
+C010    Y    N    Y         No              no        No
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+needstatin    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+no                    6     60.00            6        60.00
+yes                   4     40.00           10       100.00
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+needeye    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+no                10    100.00           10       100.00
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+needA1C    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+no                10    100.00           10       100.00
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+diabetes    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+No                  4     40.00            4        40.00
+Yes                 6     60.00           10       100.00
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+diabetes    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+No                  4     40.00            4        40.00
+Yes                 6     60.00           10       100.00
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+client    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+C001              1     10.00            1        10.00
+C002              1     10.00            2        20.00
+C003              1     10.00            3        30.00
+C004              1     10.00            4        40.00
+C005              1     10.00            5        50.00
+C006              1     10.00            6        60.00
+C007              1     10.00            7        70.00
+C008              1     10.00            8        80.00
+C009              1     10.00            9        90.00
+C010              1     10.00           10       100.00
+
+                                 Cumulative    Cumulative
+PCP    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+Y              7    100.00            7       100.00
+
+                                 Cumulative    Cumulative
+med    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+N              2     25.00            2        25.00
+Y              6     75.00            8       100.00
+
+                                 Cumulative    Cumulative
+eye    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+N              3     33.33            3        33.33
+Y              6     66.67            9       100.00
+
+                                 Cumulative    Cumulative
+A1C    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+N              3     37.50            3        37.50
+Y              5     62.50            8       100.00
+
+                                            Cumulative    Cumulative
+hyperlipidemia    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+No                        4     40.00            4        40.00
+Yes                       6     60.00           10       100.00
+
+                                      Cumulative    Cumulative
+onstatin    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+no                  8     80.00            8        80.00
+yes                 2     20.00           10       100.00
+
+                                      Cumulative    Cumulative
+diabetes    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+No                  4     40.00            4        40.00
+Yes                 6     60.00           10       100.00
+
+                                       Cumulative    Cumulative
+discharge    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+no                  10    100.00           10       100.00
+
+                                     Cumulative    Cumulative
+needeye    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+no                10    100.00           10       100.00
+
+                                     Cumulative    Cumulative
+needA1C    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+no                10    100.00           10       100.00
+
+                                        Cumulative    Cumulative
+needstatin    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+no                    6     60.00            6        60.00
+yes                   4     40.00           10       100.00
+
+client  PCP  med  eye  A1C  hyperlipidemia  onstatin  diabetes  discharge  needeye  needA1C  needstatin
+C001    Y    Y    N    N    Yes             no        Yes       no         no       no       yes
+C002              Y    Y    No              no        No        no         no       no       no
+C003    Y    N    N         Yes             no        Yes       no         no       no       yes
+C004    Y    Y    Y    Y    No              no        No        no         no       no       no
+C005         Y    Y    Y    Yes             yes       Yes       no         no       no       no
+C006    Y    Y         N    Yes             no        Yes       no         no       no       yes
+C007    Y    Y    Y    Y    No              no        No        no         no       no       no
+C008              N    N    Yes             no        Yes       no         no       no       yes
+C009    Y    Y    Y    Y    Yes             yes       Yes       no         no       no       no
+C010    Y    N    Y         No              no        No        no         no       no       no
+

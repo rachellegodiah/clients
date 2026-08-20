@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_categ_genmod_logistic",
+  "source_file": "categ.HW10.sas",
+  "source_blob_sha": "9f5f158e25207d1c79c4c8f631f450bcad128f5f",
+  "source_commit": "cb643b1cd19b140f461ab8befd8c7c551d87cb67",
+  "notes": "PROC GENMOD (Poisson) + PROC LOGISTIC on the automobile seatbelt/ejection/injury dataset; fully self-contained via the original inline datalines, no substitution needed."
+}

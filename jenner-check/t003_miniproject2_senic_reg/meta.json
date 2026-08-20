@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_miniproject2_senic_reg",
+  "source_file": "Mini Project 2.sas",
+  "source_blob_sha": "31b7d9ab2deebf6e2e4a26364e88432b627a70b4",
+  "source_commit": "cb643b1cd19b140f461ab8befd8c7c551d87cb67",
+  "notes": "PROC REG (incl. stepwise selection) on a mock SENIC-style hospital dataset (los, infection, facilities, xray, school, age, census, culture, nurses) substituted for the local CSV path the original reads via PROC IMPORT. Trimmed from the original's 9 sequential PROC REG calls to 4 representative ones (single predictor, multi-predictor, stepwise selection) after the full version tripped the API's 30s anonymous-tier execution limit."
+}

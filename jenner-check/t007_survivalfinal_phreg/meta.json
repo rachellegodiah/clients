@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_survivalfinal_phreg",
+  "source_file": "survivalfinal.sas",
+  "source_blob_sha": "9bb537a228821108bebbe199647d5a535c5e9ed2",
+  "source_commit": "cb643b1cd19b140f461ab8befd8c7c551d87cb67",
+  "notes": "PROC UNIVARIATE + PROC CORR + PROC LIFETEST + PROC PHREG (incl. baseline survival output) on a mock 20-row survival cohort (id, age, gender, hr, sysbp, bmi, chf, lenfol, fstat) shaped like the whas500 dataset the original reads from a local .sas7bdat path. Trimmed the original's longer PHREG/LOESS/GPLOT chain to the two representative PHREG calls plus the univariate/corr/lifetest steps that precede them."
+}

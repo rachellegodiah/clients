@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_clients_freq",
+  "source_file": "clients.sas",
+  "source_blob_sha": "0eb771c10f04dd8b3b5bca54353e6794f87be433",
+  "source_commit": "cb643b1cd19b140f461ab8befd8c7c551d87cb67",
+  "notes": "PROC FREQ/SORT/PRINT chain computing discharge/needeye/needA1C/needstatin flags on a mock client-registry dataset (client, PCP, med, eye, A1C, hyperlipidemia, onstatin, diabetes) substituted for the local XLSX the original reads via PROC IMPORT. Preserves the original's literal string comparison against '.' (e.g. if PCP='.') rather than a missing-value check -- that's the script's own logic, faithfully reproduced."
+}

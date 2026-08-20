@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T15:26:31.339310Z",
+  "_captured_run_id": "r_95e6b75856e44b899111812ba6d10d49",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote clients2 (10 rows, 8 columns).",
+    "NOTE: Wrote clients2 (10 rows, 9 columns).",
+    "NOTE: PROC SORT data=clients2",
+    "NOTE: PROC PRINT data=clients2",
+    "NOTE: Wrote clients3 (10 rows, 9 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

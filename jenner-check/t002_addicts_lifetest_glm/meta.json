@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_addicts_lifetest_glm",
+  "source_file": "addicts.sas",
+  "source_blob_sha": "b326f097559a5fa8580c1849ffc61b6dcf8ec3a8",
+  "source_commit": "cb643b1cd19b140f461ab8befd8c7c551d87cb67",
+  "notes": "PROC LIFETEST + PROC GLM + PROC UNIVARIATE + PROC MEANS + PROC FREQ on the 266-row addicts survival dataset (self-contained inline datalines). Dropped two lines that referenced undefined identifiers in the original (lsmeans treat -- treat was never a CLASS variable; proc sgplot data=original_data -- original_data was never created) -- both are the script's own errors, not something to test."
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T15:26:31.339727Z",
+  "_captured_run_id": "r_6f42bed36fa94af5a23c4c6b6539d27e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rt (10 rows, 2 columns).",
+    "NOTE: Wrote rt2 (10 rows, 3 columns).",
+    "NOTE: PROC PRINT data=rt2",
+    "NOTE: PROC MIXED data=rt2",
+    "NOTE: PROC GLM data=rt2"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

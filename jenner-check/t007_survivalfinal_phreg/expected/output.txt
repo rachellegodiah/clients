@@ -1,0 +1,265 @@
+
+  Obs  id  age  gender   hr  sysbp   bmi  chf  lenfol  fstat
+    1   1   65       0   89    152  25.4    0    2178      0
+    2   2   88       1   84    120    24    0    2172      0
+    3   3   77       0   83    147  22.1    1     351      1
+    4   4   81       1   65    123  26.6    0    2183      0
+    5   5   78       0   74    116  24.4    0    1210      0
+    6   6   82       1  100    132  22.9    1    2015      0
+    7   7   66       0   88    130  25.4    0    1990      0
+    8   8   81       1   70    143  25.9    0     280      1
+    9   9   52       0  100    154  23.2    1     995      1
+   10  10   82       1  100    149  23.9    0    2201      0
+   11  11   61       0   87    106  28.5    0    2189      0
+   12  12   71       1   68    156  27.5    0     273      1
+   13  13   75       0  100    106  21.6    1    2210      0
+   14  14   63       1   95    121  32.9    0    2154      0
+   15  15   76       0   79    118  27.5    1     502      1
+   16  16   82       1   60    122  22.3    0    2183      0
+   17  17   63       0  108    130  27.5    1     158      1
+   18  18   60       1   84    152  30.6    0    2186      0
+   19  19   84       0   76    121  24.4    1     350      1
+   20  20   66       1   89    128  26.4    0    2172      0
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  lenfol
+
+                                                        Moments
+
+N                                  7    Sum Weights                        7
+Mean                      415.571429    Sum Observations         2909.000000
+Std Deviation             275.900258    Variance                76120.952381
+Skewness                    1.912643    Kurtosis                    4.100506
+Uncorrected SS        1665623.000000    Corrected SS           456725.714286
+Coeff Variation            66.390574    Std Error Mean            104.280496
+
+           Basic Statistical Measures            
+
+Location              Variability                
+--------  ----------  -------------  ------------
+Mean      415.571429  Std Deviation    275.900258
+Median    350.000000  Variance       76120.952381
+Mode               .  Range            837.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      158.000000
+1%          158.000000
+5%          158.000000
+10%         158.000000
+25% Q1      273.000000
+50% Median  350.000000
+75% Q3      502.000000
+90%         995.000000
+95%         995.000000
+99%         995.000000
+100% Max    995.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+158.000000         6  280.000000         2
+273.000000         4  350.000000         7
+280.000000         2  351.000000         1
+350.000000         7  502.000000         5
+351.000000         1  995.000000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.985131    Pr > |t|    0.0072
+                                    Sign           M       3.5    Pr >= |M|   0.0156
+                                    Signed Rank    S        14    Pr >= |S|   0.0156
+
+                    The CORR Procedure
+          8 Variables:    lenfol   id   age   gender   hr   sysbp   bmi   chf
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+lenfol          20  1497.60000  856.62424  29952.00000  158.00000  2210.00000
+id              20    10.50000    5.91608    210.00000    1.00000    20.00000
+age             20    72.65000    9.96982   1453.00000   52.00000    88.00000
+gender          20     0.50000    0.51299     10.00000    0.00000     1.00000
+hr              20    84.95000   13.29216   1699.00000   60.00000   108.00000
+sysbp           20   131.30000   16.02662   2626.00000  106.00000   156.00000
+bmi             20    25.65000    2.90018    513.00000   21.60000    32.90000
+chf             20     0.35000    0.48936      7.00000    0.00000     1.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+              lenfol        id       age    gender        hr     sysbp       bmi       chf
+--------  --------  --------  --------  --------  --------  --------  --------  --------
+lenfol     1.00000  -0.12557  -0.05064   0.34051   0.15774  -0.25448   0.04785  -0.48993
+              .       0.5978    0.8321    0.1418    0.5066    0.2789    0.8412    0.0283
+id        -0.12557   1.00000  -0.25119   0.08671   0.06191  -0.17153   0.35553   0.15453
+            0.5978      .       0.2854    0.7162    0.7954    0.4696    0.1240    0.5154
+age       -0.05064  -0.25119   1.00000   0.30358  -0.43820  -0.25920  -0.48392   0.00485
+            0.8321    0.2854      .       0.1932    0.0533    0.2698    0.0306    0.9838
+gender     0.34051   0.08671   0.30358   1.00000  -0.26629   0.21126   0.22995  -0.52414
+            0.1418    0.7162    0.1932      .       0.2564    0.3713    0.3294    0.0177
+hr         0.15774   0.06191  -0.43820  -0.26629   1.00000   0.05492   0.00580   0.41549
+            0.5066    0.7954    0.0533    0.2564      .       0.8181    0.9806    0.0685
+sysbp     -0.25448  -0.17153  -0.25920   0.21126   0.05492   1.00000   0.00238  -0.07449
+            0.2789    0.4696    0.2698    0.3713    0.8181      .       0.9921    0.7550
+bmi        0.04785   0.35553  -0.48392   0.22995   0.00580   0.00238   1.00000  -0.38382
+            0.8412    0.1240    0.0306    0.3294    0.9806    0.9921      .       0.0948
+chf       -0.48993   0.15453   0.00485  -0.52414   0.41549  -0.07449  -0.38382   1.00000
+            0.0283    0.5154    0.9838    0.0177    0.0685    0.7550    0.0948      .
+The LIFETEST Procedure
+
+
+                              Product-Limit Survival Estimates                              
+
+   lenfol            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+---------  --------  --------  --------  -----------------------  -------------  -----------
+   0.0000              1.0000    0.0000                   0.0000              0           20
+ 158.0000              0.9500    0.0500                   0.0487              1           19
+ 273.0000              0.9000    0.1000                   0.0671              2           18
+ 280.0000              0.8500    0.1500                   0.0798              3           17
+ 350.0000              0.8000    0.2000                   0.0894              4           16
+ 351.0000              0.7500    0.2500                   0.0968              5           15
+ 502.0000              0.7000    0.3000                   0.1025              6           14
+ 995.0000              0.6500    0.3500                   0.1067              7           13
+1210.0000  *                                                                  7           12
+1990.0000  *                                                                  7           11
+2015.0000  *                                                                  7           10
+2154.0000  *                                                                  7            9
+2172.0000  *                                                                  7            8
+2172.0000  *                                                                  7            7
+2178.0000  *                                                                  7            6
+2183.0000  *                                                                  7            5
+2183.0000  *                                                                  7            4
+2186.0000  *                                                                  7            3
+2189.0000  *                                                                  7            2
+2201.0000  *                                                                  7            1
+2210.0000  *                                                                  7            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG                 .            .
+         50               .  LOGLOG           351.000            .
+         25         426.500  LOGLOG           158.000            .
+
+    Mean  Standard Error
+--------  --------------
+ 792.200          76.076
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Summary of the Number of Censored and Uncensored Values
+
+   Total    Failed  Censored  Percent Censored
+--------  --------  --------  ----------------
+      20         7        13             65.00
+
+     The PHREG Procedure      
+      Model Information       
+
+Data Set            WORK.HEART
+Dependent Variable  lenfol    
+Censoring Variable  fstat     
+Censoring Value(s)  0         
+Ties Handling       BRESLOW   
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      20         7        13             65.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               39.567           24.401
+AIC                    39.567           38.401
+SBC                    39.567           38.022
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     15.1659         7      0.0339
+Wald                  6.9516         7      0.4339
+Score                15.3837         7      0.0314
+
+                     Analysis of Maximum Likelihood Estimates                      
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+---------  --------  --------  --------------  ----------  ----------  ------------
+id                1   0.10384         0.10904      0.9069      0.3409         1.109
+age               1   0.09758         0.09291      1.1030      0.2936         1.102
+gender            1  -1.20071         1.96199      0.3745      0.5405         0.301
+hr                1  -0.05214         0.07090      0.5409      0.4621         0.949
+sysbp             1   0.12606         0.06587      3.6621      0.0557         1.134
+bmi               1   0.30586         0.31348      0.9520      0.3292         1.358
+chf               1   3.10092         2.10291      2.1744      0.1403        22.218
+
+     The PHREG Procedure      
+      Model Information       
+
+Data Set            WORK.HEART
+Dependent Variable  lenfol    
+Censoring Variable  fstat     
+Censoring Value(s)  0         
+Ties Handling       BRESLOW   
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      20         7        13             65.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               39.567           24.401
+AIC                    39.567           38.401
+SBC                    39.567           38.022
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     15.1659         7      0.0339
+Wald                  6.9516         7      0.4339
+Score                15.3837         7      0.0314
+
+                                   Analysis of Maximum Likelihood Estimates                                    
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+id                1   0.10384         0.10904      0.9069      0.3409         1.109         0.896         1.374
+age               1   0.09758         0.09291      1.1030      0.2936         1.102         0.919         1.323
+gender            1  -1.20071         1.96199      0.3745      0.5405         0.301         0.006        14.079
+hr                1  -0.05214         0.07090      0.5409      0.4621         0.949         0.826         1.091
+sysbp             1   0.12606         0.06587      3.6621      0.0557         1.134         0.997         1.291
+bmi               1   0.30586         0.31348      0.9520      0.3292         1.358         0.735         2.510
+chf               1   3.10092         2.10291      2.1744      0.1403        22.218         0.360      1369.988
+

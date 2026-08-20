@@ -1,0 +1,172 @@
+
+  Obs     ct   rna          lrna
+    1  23.71  8300  3.9190780924
+    2   23.5  8300  3.9190780924
+    3  23.23  8300  3.9190780924
+    4  25.96  1660   3.220108088
+    5  26.25  1660   3.220108088
+    6   26.1  1660   3.220108088
+    7   24.1  4000  3.6020599913
+    8  24.55  4000  3.6020599913
+    9  27.02   830  2.9190780924
+   10   27.3   830  2.9190780924
+
+         The Mixed Procedure         
+          Model Information          
+
+Data Set                     WORK.RT2
+Dependent Variable                 ct
+Estimation Method                REML
+Residual Variance Method      Profile
+Fixed Effects SE Method   Model-Based
+
+          Dimensions           
+
+Covariance Parameters         1
+Columns in X                  2
+
+         Number of Observations          
+
+Number of Observations Read            10
+Number of Observations Used            10
+Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+         Covariance Parameter Estimates         
+
+Cov Parm  Estimate     Alpha     Lower     Upper
+--------  --------  --------  --------  --------
+Residual    0.0595    0.0500    0.0282    0.1984
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+lrna             1       8.0    341.85    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      -2.0646
+AIC (Smaller is Better)     1.9354
+AICC (Smaller is Better)    2.6021
+BIC (Smaller is Better)     2.5406
+          The GLM Procedure          
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+                            The GLM Procedure                             
+                          Dependent Variable: ct                          
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        20.35188     20.35188    341.85    <.0001
+Error                   8         0.47628      0.05954                    
+Corrected Total         9        20.82816                                 
+
+R-Square  Coeff Var  Root MSE    ct Mean
+--------  ---------  --------  ---------
+0.977133    0.96932  0.243998  25.172000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+lrna             1   20.35188     20.35188    341.85    <.0001
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+lrna             1     20.35188     20.35188    341.85    <.0001
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  38.17898         0.70771     53.95    <.0001
+lrna       -3.77453         0.20415    -18.49    <.0001
+
+         The Mixed Procedure         
+          Model Information          
+
+Data Set                     WORK.RT2
+Dependent Variable                 ct
+Estimation Method                REML
+Residual Variance Method      Profile
+Fixed Effects SE Method   Model-Based
+
+          Dimensions           
+
+Covariance Parameters         1
+Columns in X                  2
+
+         Number of Observations          
+
+Number of Observations Read            10
+Number of Observations Used            10
+Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+         Covariance Parameter Estimates         
+
+Cov Parm  Estimate     Alpha     Lower     Upper
+--------  --------  --------  --------  --------
+Residual    0.0595    0.0500    0.0282    0.1984
+
+         Type 3 Tests of Fixed Effects          
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+lrna             1       8.0    341.85    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      -2.0646
+AIC (Smaller is Better)     1.9354
+AICC (Smaller is Better)    2.6021
+BIC (Smaller is Better)     2.5406
+
+                             Solution for Fixed Effects                              
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|     Lower     Upper
+---------  --------  --------------  --------  --------  --------  --------  --------
+Intercept   38.1790          0.7077         .     53.95    <.0001   36.7919   39.5661
+lrna        -3.7745          0.2041         .    -18.49    <.0001   -4.1747   -3.3744
+
+  Obs      ct       top  bottom       targetrna
+    1   31.94  -8.78844  -4.203  123.3082540342
+    2   32.16  -8.56844  -4.203  109.3071533707
+    3   31.41  -9.31844  -4.203  164.8513670517
+    4  30.759  -9.96944  -4.203  235.4951230904
+    5   31.02  -9.70844  -4.203  204.1189927597
+    6   32.44  -8.28844  -4.203   93.7625700077
+
+  Obs  sample     ct
+    1  c1      23.71
+    2  c1       23.5
+    3  c1      23.23
+    4  c2      25.96
+    5  c2      26.25
+    6  c2       26.1
+
+                                                  The MEANS Procedure
+
+                                                 Analysis Variable : ct
+
+                              N
+        sample              Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        c1                    3              3     23.4800000      0.2406242     23.2300000     23.7100000
+        c2                    3              3     26.1033333      0.1450287     25.9600000     26.2500000
+        --------------------------------------------------------------------------------------------------
+
+
+  Obs  sample     ct   rna          lrna
+    1  c1      23.48  8300  3.9190780924
+    2  c2       26.1  1660   3.220108088
+

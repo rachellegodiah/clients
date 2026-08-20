@@ -1,0 +1,155 @@
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable          count
+Distribution             poisson
+Link Function                log
+Number of Observations         8
+
+              Analysis of Maximum Likelihood Parameter Estimates              
+
+Parameter                   DF  Estimate  Std Error     Chi-Square  Pr > ChiSq
+--------------------  --------  --------  ---------  -------------  ----------
+Intercept                    1   11.9661     0.0025  22531200.8095      <.0001
+seatbelt_1                   1    0.9605     0.0030    104993.9655      <.0001
+ejected_1                    1   -3.5256     0.0149     56146.6917      <.0001
+seatbelt_1*ejected_1         1   -2.3996     0.0333      5180.2574      <.0001
+Injury_1                     1   -5.0436     0.0312     26129.1086      <.0001
+seatbelt_1*Injury_1          1   -1.7173     0.0540      1010.8035      <.0001
+ejected_1*Injury_1           1    2.7978     0.0553      2563.7392      <.0001
+
+         Criteria For Assessing Goodness Of Fit          
+
+Criterion                      DF         Value  Value/DF
+-----------------------  --------  ------------  --------
+Deviance                        1        2.8540    2.8540
+Scaled Deviance                 1        2.8540    2.8540
+Pearson Chi-Square              1        2.5558    2.5558
+Scaled Pearson X2               1        2.5558    2.5558
+Log Likelihood                     6680715.8936          
+Full Log Likelihood                    -39.9264          
+AIC (smaller is better)                 93.8528          
+BIC (smaller is better)                 94.4089          
+                                                         7.10b
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.AUTOMOBILE 
+Response Variable          Injury          
+Number of Response Levels  2               
+Frequency Variable         count           
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read    576184
+Number of Observations Used    576184
+
+            Response Profile            
+   Probability modeled is Injury='0'    
+
+Ordered Value  Injury    Total Frequency
+-------------  --------  ---------------
+            1  0                  574182
+            2  1                    2002
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+seatbelt  0                        0
+          1                        1
+ejected   0                        0
+          1                        1
+Injury    0                        0
+          1                        1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC             26670.806                 23109.083
+SC              26682.071                 23154.140
+-2 Log L        26668.806                 23101.083
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio   3567.7230         3      <.0001
+Score             13988.9568         3      <.0001
+Wald               4856.0451         3      <.0001
+
+                         Analysis of Maximum Likelihood Estimates                          
+
+Parameter                         DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                          1    5.0505          0.0316       25547.4703      <.0001
+seatbelt          1                1    1.6961          0.0554         936.7273      <.0001
+ejected           1                1   -2.8200          0.0568        2464.5690      <.0001
+seatbelt*ejected  1 1              1    0.4420          0.2786           2.5162      0.1127
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant        61.4  Somers' D     0.540
+Percent Discordant         7.4  Gamma         0.786
+Percent Tied              31.3  Tau-a         0.004
+Pairs               1149512364  c             0.770
+
+                                                         7.10b
+
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable          count
+Distribution             poisson
+Link Function                log
+Number of Observations         8
+
+              Analysis of Maximum Likelihood Parameter Estimates              
+
+Parameter                   DF  Estimate  Std Error     Chi-Square  Pr > ChiSq
+--------------------  --------  --------  ---------  -------------  ----------
+Intercept                    1   11.9661     0.0025  22531200.8095      <.0001
+seatbelt_1                   1    0.9605     0.0030    104993.9655      <.0001
+ejected_1                    1   -3.5256     0.0149     56146.6917      <.0001
+seatbelt_1*ejected_1         1   -2.3996     0.0333      5180.2574      <.0001
+Injury_1                     1   -5.0436     0.0312     26129.1086      <.0001
+seatbelt_1*Injury_1          1   -1.7173     0.0540      1010.8035      <.0001
+ejected_1*Injury_1           1    2.7978     0.0553      2563.7392      <.0001
+
+         Criteria For Assessing Goodness Of Fit          
+
+Criterion                      DF         Value  Value/DF
+-----------------------  --------  ------------  --------
+Deviance                        1        2.8540    2.8540
+Scaled Deviance                 1        2.8540    2.8540
+Pearson Chi-Square              1        2.5558    2.5558
+Scaled Pearson X2               1        2.5558    2.5558
+Log Likelihood                     6680715.8936          
+Full Log Likelihood                    -39.9264          
+AIC (smaller is better)                 93.8528          
+BIC (smaller is better)                 94.4089          
+
+                                  Observation Statistics                                  
+
+     Obs    Predicted   Std Err        Lower        Upper  Resid Raw  Resid Chi  Resid Dev
+--------  -----------  --------  -----------  -----------  ---------  ---------  ---------
+       1    1098.1319    0.0299    1035.5827    1164.4592     6.8681     0.2073     0.2070
+       2      20.8681    0.0744      18.0360      24.1449    -6.8681    -1.5035    -1.5999
+       3  411117.8681    0.0016  409863.1160  412376.4615    -6.8681    -0.0107    -0.0107
+       4     476.1319    0.0449     435.9950     519.9638     6.8681     0.3148     0.3140
+       5    4630.8681    0.0147    4499.6525    4765.9100    -6.8681    -0.1009    -0.1010
+       6     490.1319    0.0443     449.3613     534.6017     6.8681     0.3102     0.3095
+       7  157335.1319    0.0025  156559.6655  158114.4394     6.8681     0.0173     0.0173
+       8    1014.8681    0.0311     954.8479    1078.6610    -6.8681    -0.2156    -0.2158

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T15:26:31.337364Z",
+  "_captured_run_id": "r_b2da0c7411704c539bc56e06bc3d703c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote automobile (8 rows, 4 columns).",
+    "NOTE: PROC GENMOD data=automobile",
+    "NOTE: PROC LOGISTIC data=automobile"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

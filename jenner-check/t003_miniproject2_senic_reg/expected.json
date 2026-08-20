@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-20T15:26:31.338403Z",
+  "_captured_run_id": "r_1e665ab0823146a9ad892d6da5dc9ea7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote senic (10 rows, 9 columns).",
+    "NOTE: PROC REG data=senic"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
